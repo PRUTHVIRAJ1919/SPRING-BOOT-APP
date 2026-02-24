@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" th:href="@{/web.css}">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+	integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+	integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet"
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<script type="text/javascript"
+	src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"
+	integrity="sha512-rd0qOHVMOcez6pLWPVFIv7EfSdGKLt+eafXh4RO/12Fgr41hDQxfGvoi1Vy55QIVcQEujUE1LQrATCLl2Fs+ag=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+</head>
+<body class="cat-body">
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+		integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+	<script src="/js/web.js" defer="defer"></script>
+
+   <section class="main-category-header" th:fragment="moved-category">
+	<header class="catgory-header">
+
+		<a th:href="@{/}" id="c-logo"> online shopping </a>
+
+		<nav class="cat-nav2">
+
+			<form action="" method="get">
+				<input type="text" placeholder="seacrh productr..."> <label><i
+					class="fa-solid fa-magnifying-glass"></i></label>
+			</form>
+
+			<div class="login-module">
+
+				<h3>login</h3>
+
+
+			</div>
+
+		</nav>
+
+		<a th:href="@{/}" id="cat-cart"><i
+			class="fa-solid fa-cart-shopping"></i>cart</a>
+
+	</header>
+
+	<nav class="large-cat-nav">
+
+		<ul class="lg-nav-links">
+			<li><a >electronics <i class="fa-solid fa-angle-down"></i> </a>
+			 
+			  <ul class="sub-menu"  >
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			
+			
+			</li>
+			<li><a th:href="@{/}">tv & Appliances <i class="fa-solid fa-angle-down"></i></a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			<li><a th:href="@{/}">men <i class="fa-solid fa-angle-down"></i> </a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			    
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			<li><a th:href="@{/}">women <i class="fa-solid fa-angle-down"></i> </a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			<li><a th:href="@{/}">boy & kids <i class="fa-solid fa-angle-down"></i></a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			<li><a th:href="@{/}">home & furniture <i class="fa-solid fa-angle-down"></i> 
+			
+			</a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			<li><a th:href="@{/}">sports & books &more <i class="fa-solid fa-angle-down"></i></a>
+			<ul class="sub-menu">
+			  
+			    <li>
+			      <div class="sub-box">
+			       <h3>mobiles</h3>
+			       <a th:href="@{/}">realme</a>
+			        <a th:href="@{/}">samsaung</a>
+			         <a th:href="@{/}">iphone</a>
+			          <a th:href="@{/}">nokia</a>
+			           <a th:href="@{/}">oneplus+</a>
+			            <a th:href="@{/}">redmi</a>
+			             <a th:href="@{/}">motorola</a>
+			             <a th:href="@{/}">infonix</a>
+			        <a th:href="@{/}">oppo</a>
+			         <a th:href="@{/}">miromax</a>
+			          <a th:href="@{/}">techno</a>
+			           <a th:href="@{/}">sony</a>
+			            <a th:href="@{/}">lenovo</a>
+			             <a th:href="@{/}">poco</a>
+			     </div>
+			    </li>
+			     
+			     
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			    
+			    <li>
+			      <div class="sub-box">
+			     <h3>mobile accessories</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			          
+			          <div class="sub-box">
+			     <h3>watchs</h3>
+			     <a th:href="@{/}">mobile charger</a>
+			        <a th:href="@{/}">screen gard</a>
+			         <a th:href="@{/}">mobile cover</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     
+			       <div class="sub-box">
+			     <h3>healthy care </h3>
+			     <a th:href="@{/}">steaming machine</a>
+			        <a th:href="@{/}">rubbing machine</a>
+			        
+			         
+			     </div>  
+			           
+			     </div>
+			    </li>
+			     
+			     
+			   
+			    
+			     
+			     
+			     <li>
+			       <div class="sub-box">
+			     <h3>speakers</h3>
+			     <a th:href="@{/}">home theatres</a>
+			        <a th:href="@{/}">blutooth speakrs</a>
+			         <a th:href="@{/}">dth sound</a>
+			          <a th:href="@{/}">camera lens</a>
+			           <a th:href="@{/}">mobile kit</a>
+			     </div>
+			     </li>
+			     
+			     
+			     
+			     
+			  
+			  </ul>
+			</li>
+			
+		</ul>
+
+	</nav>
+  </section>
+</body>
+</html>

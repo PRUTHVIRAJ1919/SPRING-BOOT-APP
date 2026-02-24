@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" th:href="@{/web.css}">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+	integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+	<script type="text/javascript" src="/js/web.js" defer></script>
+	<!-- 
+	<header class="header">
+		<h1 class="logo">
+			<i class="fa-solid fa-utensils" id="eat"></i>food
+		</h1>
+
+
+		<div class="links">
+			<a th:href="@{/}">home</a> <a th:href="@{/}">foods</a> <a
+				th:href="@{/}">service</a> <a th:href="@{/}">order</a>
+		</div>
+
+		<i class="fa-solid fa-burger" id="menu"></i>
+
+	</header>
+
+	<div class="box-container">
+
+     
+		<div class="box" th:onclick="|window.location.href='@{/product?id=this.src}'|">
+
+			<img alt=""
+				src="https://image.lexica.art/full_jpg/f65bf8d0-522a-4232-9b94-9da25c4a1453" onclick="test(this.src)">
+
+			<div class="info">
+				<a th:href="@{/}"><i class="fa-solid fa-expand"></i></a> <a
+					th:href="@{/}"><i class="fa-solid fa-cart-plus"></i></a> <a
+					th:href="@{/}"><i class="fa-regular fa-heart"></i></a>
+			</div>
+
+		</div>
+
+		<div class="box">
+
+			<img alt=""
+				src="https://image.lexica.art/full_webp/78b2700b-f4a0-404e-aa73-0a340bcdd6d2">
+
+			<div class="info">
+				<a th:href="@{/}"><i class="fa-solid fa-expand"></i></a> <a
+					th:href="@{/}"><i class="fa-solid fa-cart-plus"></i></a> <a
+					th:href="@{/}"><i class="fa-regular fa-heart"></i></a>
+			</div>
+
+		</div>
+
+		<div class="box">
+
+			<img alt=""
+				src="https://image.lexica.art/full_webp/1d08f445-e57d-41d4-a540-dcc421297c63">
+
+			<div class="info">
+				<a th:href="@{/}"><i class="fa-solid fa-expand"></i></a> <a
+					th:href="@{/}"><i class="fa-solid fa-cart-plus"></i></a> <a
+					th:href="@{/}"><i class="fa-regular fa-heart"></i></a>
+			</div>
+
+		</div>
+
+
+		<div class="slide-image">
+
+			<a th:href="@{ ${g} }">[[${g}]]</a>
+				
+				<div class="img">
+				
+				<img alt=""
+				src="https://image.lexica.art/full_jpg/f65bf8d0-522a-4232-9b94-9da25c4a1453">
+				</div>
+
+		</div>
+		
+		
+		<div class="card">
+		  <p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries,</p>
+				
+		   <div class="text">
+		    <a th:href="@{/}">hell</a>
+		   </div>		
+				
+		</div>
+
+
+	</div>
+
+ -->
+
+
+
+	<header class="header">
+
+		<i class="fa-solid fa-bars" id="bar"></i>
+
+		<h1 class="logo">
+			<i class="fa-solid fa-utensils" id="food"></i> Restaurant
+		</h1>
+
+		<nav class="navbar">
+			<a th:href="@{/}">home</a> <a th:href="@{/}">foods</a> <a
+				th:href="@{/}">orders</a> <a th:href="@{/}">about</a> <a
+				th:href="@{/}">home</a>
+
+		</nav>
+
+		<div class="links">
+			<a th:href="@{/}"><i class="fa-solid fa-heart"></i></a> <a><i
+				class="fa-solid fa-cart-shopping" id="cart-ic"></i></a> <a
+				th:href="@{/}"><i class="fa-solid fa-user"></i></a>
+		</div>
+
+	</header>
+
+
+
+	<section class="cat-section">
+
+
+		<a th:href="@{/}" class="cat"> <img alt=""
+			src="https://png.pngtree.com/png-vector/20251101/ourmid/pngtree-delicious-fast-food-combo-burger-fries-drink-and-fresh-fruit-transparent-png-image_17859114.webp">
+			<h3>burger</h3>
+		</a> <a th:href="@{/}" class="cat"> <img alt="" src="/4.png">
+			<h3>chicken</h3>
+		</a> <a th:href="@{/}" class="cat"> <img alt="" src="/6.png">
+			<h3>pizza</h3>
+		</a> <a th:href="@{/}" class="cat"> <img alt="" src="7.png">
+			<h3>chicke</h3>
+		</a> <a th:href="@{/}" class="cat"> <img alt="" src="/5.png">
+			<h3>dinner</h3>
+		</a> <a th:href="@{/}" class="cat"> <img alt="" src="/8.png">
+			<h3>coffe</h3>
+		</a>
+
+	</section>
+
+
+	<div class="flex-p">
+
+		<div class="content-f">
+
+			<h1>Delicious food</h1>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam
+				pretium odio neque, sed interdum nibh cursus in. Vivamus ipsum enim,
+				tristique sit amet nequ</p>
+		</div>
+
+		<div class="img">
+			<img alt="" src="/6.png">
+		</div>
+	</div>
+
+
+
+	<div class="dishes">
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/10689/10689370.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+			<div class="p-img">
+				<img alt="" src="/7.png">
+			</div>
+
+		</div>
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/10694/10694590.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+			<div class="p-img">
+				<img alt="" src="/8.png">
+			</div>
+
+		</div>
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/18002/18002562.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+			<div class="p-img">
+				<img alt=""
+					src="https://image.lexica.art/full_webp/1d08f445-e57d-41d4-a540-dcc421297c63">
+			</div>
+
+		</div>
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/12499/12499292.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+			<div class="p-img">
+				<img alt="" src="/4.png">
+			</div>
+
+		</div>
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/15534/15534469.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+
+			<div class="p-img">
+				<img alt=""
+					src="https://image.lexica.art/full_webp/2e68225f-1d24-4346-91a0-2ccc23e3546c">
+			</div>
+
+		</div>
+
+		<div class="dish">
+			<img alt=""
+				src="https://cdn-icons-png.flaticon.com/128/12506/12506184.png">
+
+			<p>Lorem Ipsum is simply dummy text of the printing and
+				typesetting industry. Lorem Ipsum has been the industry's standard
+				dummy text ever since the 1500s, when an unknown printer took a
+				galley of type and scrambled it to make a type specimen book. It has
+				survived not only five centuries</p>
+
+			<div class="p-img">
+				<img alt=""
+					src="https://image.lexica.art/full_webp/e494d890-5b21-4194-9a42-ea7e662556b4">
+			</div>
+
+		</div>
+
+
+
+
+
+	</div>
+	
+	
+	
+		<div class="food-listing">
+
+			<h1 class="food-logo">most popular food</h1>
+
+			
+			<div class="food-container">
+			 
+			 
+			 <div class="food-card">
+
+				
+					<img alt=""
+						src="/adv 1.jpg">
+				
+
+				
+					<h3>cold drinks</h3>
+					
+					
+					<div class="star">
+						<i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+						<i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+					</div>
+					
+					<a th:href="@{/}"> <button>ADD YOUR CART</button> </a>
+					
+				
+			</div>
+			
+			 
+			</div>
+			
+		</div>
+
+	<div class="whichlist">
+		<h1 class="dis">your Orders</h1>
+
+		<div class="cart-container">
+
+
+
+			<div class="cart">
+				<img alt="" src="/6.png">
+
+
+
+				<div class="flex-div">
+					<h4 class="name">burger</h4>
+					<select>
+						<option>a</option>
+						<option>a</option>
+						<option>a</option>
+					</select>
+
+
+
+				</div>
+				<a th:href="@{/}"> <i class="fa-solid fa-xmark" id="cross"></i></a>
+			</div>
+
+		</div>
+
+	</div>
+
+
+	<div class="chiefs-container">
+
+
+
+
+		<div class="chief">
+			<img alt=""
+				src="https://t3.ftcdn.net/jpg/02/68/23/40/240_F_268234059_bnchjVldaWfgfVcADWABJMMO6gqSWLgy.jpg">
+
+			<div class="ch-info">
+				<h1>john sena</h1>
+				<a th:href="@{/}">+91990373390</a>
+			</div>
+		</div>
+
+		<div class="chief">
+			<img alt=""
+				src="https://t4.ftcdn.net/jpg/06/34/13/41/240_F_634134183_p6LpIncCtzKBPLrR9FO4Qu27K5Is5vKe.jpg">
+
+			<div class="ch-info">
+				<h1>john sena</h1>
+				<a th:href="@{/}">+91 990373390</a>
+			</div>
+		</div>
+
+		<div class="chief">
+			<img alt=""
+				src="https://t4.ftcdn.net/jpg/07/09/82/97/240_F_709829754_D0WW9dTQ7KAgoozH8JBObPA7k4nRIjzP.jpg">
+
+			<div class="ch-info">
+				<h1>john sena</h1>
+				<a th:href="@{/}">+91990373390</a>
+			</div>
+		</div>
+
+		<div class="chief">
+			<img alt=""
+				src="https://t4.ftcdn.net/jpg/01/80/56/49/240_F_180564902_6jAuzv0QyTEHum9rlQgpSNlGDpVBleRi.jpg">
+
+			<div class="ch-info">
+				<h1>john sena</h1>
+				<a th:href="@{/}">+91990373390</a>
+			</div>
+		</div>
+
+
+	</div>
+
+
+	<section class="footer-section">
+
+
+		<div class="footer-container">
+
+			<div class="f-box">
+				<h2></h2>
+			</div>
+
+		</div>
+
+
+	</section>
+
+</body>
+</html>
+

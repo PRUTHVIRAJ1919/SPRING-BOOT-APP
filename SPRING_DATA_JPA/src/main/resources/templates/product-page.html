@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" th:href="@{/web.css}">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+	integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+	integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet"
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<script type="text/javascript"
+	src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"
+	integrity="sha512-rd0qOHVMOcez6pLWPVFIv7EfSdGKLt+eafXh4RO/12Fgr41hDQxfGvoi1Vy55QIVcQEujUE1LQrATCLl2Fs+ag=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+</head>
+<body class="cat-body">
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+		integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+	<script src="/js/web.js" defer="defer"></script>
+
+ 
+       <section th:insert="~{category-page::moved-category}" class="upper">
+       
+     </section>
+     
+      
+     <section class="h">
+     
+     
+       <div class="left-part">
+      
+       <h1 class="left-logo">filter</h1>
+       
+         
+            <div class="menu">
+             
+              <div class="item"> <h4>select by category <i class="fa-solid fa-angle-down"  id="down-arrow"></i></h4> 
+               
+                <div  class="sub-item">
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                      <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                </div>
+              
+              </div>
+              <div class="item"><h4>select by category <i class="fa-solid fa-angle-down" id="down-arrow1"></i></h4>
+               
+               <div  class="sub-item1">
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                        <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                </div>
+              
+              </div>
+              <div class="item"><h4>select by category <i class="fa-solid fa-angle-down" id="down-arrow2"></i></h4>
+              
+               <div  class="sub-item2">
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: red"></i>red</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: yellow"></i>yellow</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: pink"></i>pink</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: orange"></i>orange</a>
+                        <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: white"></i>white</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: green"></i>green</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: gold"></i>gold</a>
+                     <a th:href="@{/}"><i class="fa-solid fa-circle" style="color: grey"></i>grey</a>
+                </div>
+              </div>
+              <div class="item"><h4>select by category <i class="fa-solid fa-angle-down" id="down-arrow3"></i></h4>
+                <div  class="sub-item3">
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                        <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                     <a th:href="@{/}">fashion</a>
+                </div>
+              </div>
+            </div> 
+         
+     </div>
+     
+     
+     <div class="p-right-part">
+       <nav class="product-navbar">
+          <i class="fa-solid fa-bars" id="p-bars"></i>
+      <i class="fa-solid fa-border-all"></i>
+      <span>selecj</span>
+       </nav>
+       
+       
+       
+       
+       
+           <div class="main-product-section">
+               
+               <div class="m-product-card">
+                
+                  <img alt="" src="/1.jpg">
+                  
+                  <div class="hover-links">
+                    <a th:href="@{/}"><i class="fa-solid fa-cart-plus"></i>
+                     
+                    </a>
+                     <a th:href="@{/}"><i class="fa-regular fa-heart"></i>
+                         
+                     </a>
+                      <a th:href="@{/}"><i class="fa-solid fa-expand"></i>
+                     
+                      </a>
+                  </div>
+                  
+                  
+                  
+                   <div class="m-product-content">
+                    
+                      <span class="product-brand">MODERN FOOD</span>
+                       <h4>modern data</h4>
+                       <p>loremasbdwewefhbsdcsdcalsasdasaskjcascas</p>
+                       
+                       <div class="star">
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                       <i class="fa-solid fa-star-half-stroke"></i>
+                       </div>
+                       
+                         <a th:href="@{/}" id="btn"><i class="fa-solid fa-cart-plus"></i> add to cart</a>
+                   </div>
+                   
+                    
+                  
+               </div>
+               
+               <div class="m-product-card">
+                
+                  <img alt="" src="/1.jpg">
+                  
+                   <div class="hover-links">
+                    <a th:href="@{/}"><i class="fa-solid fa-cart-plus"></i>
+                     
+                    </a>
+                     <a th:href="@{/}"><i class="fa-regular fa-heart"></i>
+                         
+                     </a>
+                      <a th:href="@{/}"><i class="fa-solid fa-expand"></i>
+                     
+                      </a>
+                  </div>
+                  
+                   <div class="m-product-content">
+                    
+                      <span class="product-brand">MODERN FOOD</span>
+                       <h4>modern data</h4>
+                       <p>loremasbdwewefhbsdcsdcalsasdasaskjcascas</p>
+                       
+                       <div class="star">
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                       </div>
+                       
+                         <a th:href="@{/}" id="btn"><i class="fa-solid fa-cart-plus"></i> add to cart</a>
+                   </div>
+                   
+                    
+                  
+               </div>
+               
+               <div class="m-product-card">
+                
+                  <img alt="" src="/1.jpg">
+                  
+                   <div class="hover-links">
+                    <a th:href="@{/}"><i class="fa-solid fa-cart-plus"></i>
+                     
+                    </a>
+                     <a th:href="@{/}"><i class="fa-regular fa-heart"></i>
+                         
+                     </a>
+                      <a th:href="@{/}"><i class="fa-solid fa-expand"></i>
+                     
+                      </a>
+                  </div>
+                  
+                   <div class="m-product-content">
+                    
+                      <span class="product-brand">MODERN FOOD</span>
+                       <h4>modern data</h4>
+                       <p>loremasbdwewefhbsdcsdcalsasdasaskjcascas</p>
+                       
+                       <div class="star">
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star-half-stroke"></i>
+                       </div>
+                       
+                         <a th:href="@{/}" id="btn"><i class="fa-solid fa-cart-plus"></i> add to cart</a>
+                   </div>
+                   
+                   
+                   
+                    
+                  
+               </div>
+               
+               <div class="m-product-card">
+                
+                  <img alt="" src="/1.jpg">
+                  
+                   <div class="hover-links">
+                    <a th:href="@{/}"><i class="fa-solid fa-cart-plus"></i>
+                     
+                    </a>
+                     <a th:href="@{/}"><i class="fa-regular fa-heart"></i>
+                         
+                     </a>
+                      <a th:href="@{/}"><i class="fa-solid fa-expand"></i>
+                     
+                      </a>
+                  </div>
+                  
+                   <div class="m-product-content">
+                    
+                      <span class="product-brand">MODERN FOOD</span>
+                       <h4>modern data</h4>
+                       <p>loremasbdwewefhbsdcsdcalsasdasaskjcascas
+                       loremasbdwewefhbsdcsdcalsasdasaskjcascas</p>
+                       
+                       <div class="star">
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                       <i class="fa-solid fa-star-half-stroke"></i>
+                       </div>
+                       
+                         <a th:href="@{/}" id="btn"><i class="fa-solid fa-cart-plus"></i> add to cart</a>
+                   </div>
+                   
+                    
+                  
+               </div>
+           
+           </div>
+           
+           </div>
+    
+     </section>
+       
+       
+       
+       
+        
+        
+     
+          
+   
+ 
+</body>
+</html>
